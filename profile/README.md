@@ -12,8 +12,6 @@ Organizamos charlas, talleres y dinámicas, y creamos un espacio seguro donde pa
 
 Nuestra misión es generar un punto de encuentro, en el formato que sea, para aprender y estar en comunidad alrededor de la tecnología.
 
-📍 Gijón/Oviedo · Asturias  ·  📆 Un viernes al mes  ·  🕰️ De septiembre a junio
-
 ## 🌐 Web
 
 **[asturiascrafters.com](https://asturiascrafters.com)** · [English version](https://asturiascrafters.com/en/)
@@ -24,9 +22,9 @@ Nuestra misión es generar un punto de encuentro, en el formato que sea, para ap
 
 ## 🔗 Redes y contacto
 
-- 🎟️ [Eventos en Saraos.tech](https://saraos.tech/@asturias-software-crafters): apúntate al próximo
-- 🎤 [Propón tu idea](https://go.asturiascrafters.com/c4t): Call For Things
-- 📣 [Canal de Telegram](https://t.me/+F_0R2L0OowljMGY0): avisos, ofertas de empleo, salidas a otros eventos…
+- 🎟️ [Eventos en Saraos.tech](https://saraos.tech/@asturias-software-crafters)
+- 🎤 [Propón tu idea](https://go.asturiascrafters.com/c4t)
+- 📣 [Canal de Telegram](https://t.me/+F_0R2L0OowljMGY0)
 - 💼 [LinkedIn](https://linkedin.com/company/asturiaswcraft)
 - 🦋 [Bluesky](https://bsky.app/profile/asturiascrafters.com)
 - ✖️ [X](https://x.com/asturiaswcraft)
